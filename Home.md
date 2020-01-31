@@ -21,7 +21,7 @@ In a car manufacturing industry, there is a need for a machine which can be able
   
   |sl.no.|Observation from Surveys|Requirements|
   |-|-|-|
-  |1|No of operations|The machine should work fine for at least 3to 5 attempts|
+  |1|No of operations|The machine should work fine for at least 1 Hours|
   |2|Cost|Machine should be built with minimum budget|
   |3|Weight of Machine|It should easy to carry| 
   |4|Number of objects to be dropped in the assembly of line|1 objects per minute|
@@ -57,7 +57,7 @@ In a car manufacturing industry, there is a need for a machine which can be able
    |4|it hold the object safely.|
 
 ## Problem Definition :
- Design a semi-automatic 5 Degree of Robotic Arm which is user-friendly and able to returns its original position after dropping object. The Machine constracted should be approximately 2fts. It weight should approximately less than 3kg. It should work atleast for 1hours and should carry light weight object. The budget to build it should exceed RS.3500.The base of the Robotic arm should be able to hold the rest of the parts stable. It should be able to pick and drop the object. And the Robotic Arm should be able to reset back to its original position after the process completion.
+ Design a semi-automatic 5 Degree of Robotic Arm which is user-friendly and able to returns its original position after dropping object. The Machine constracted should be approximately 2fts. It weight should approximately less than 3kg. It should work atleast for 1hours and should carry light weight object. The budget to build it should be less than RS.3500.The base of the Robotic arm should be able to hold the rest of the parts stable. It should be able to pick and drop the object. And the Robotic Arm should be able to reset back to its original position after the process completion.
                                      
 
 
